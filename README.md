@@ -140,7 +140,7 @@ No start fee. 1,000 posts cost $1 or less. Set a maximum cost per run in the Api
 
 **Do media links expire?** They are Telegram CDN links with a token. Download the files soon after the run.
 
-**Is it legal?** The Actor reads only pages that Telegram publishes for anyone without login. You are responsible for how you use the data.
+**Is it legal?** Web scraping is legal if you are extracting publicly available data. The Actor reads only pages that Telegram publishes for anyone without login. You are responsible for how you use the data.
 
 ## Call it by API
 
